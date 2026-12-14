@@ -1,22 +1,22 @@
 {
-  "title": "Share in 4 Simple Steps",
-  "subtitle": "From install to transfer in under a minute.",
+  "title": "Share files in 4 steps",
+  "subtitle": "Install VayuShare on both Android devices, connect them, and choose what to send.",
   "steps": [
     {
       "title": "Install",
-      "text": "Download VayuShare free from Google Play on both devices."
+      "text": "Get VayuShare from Google Play on both Android devices."
     },
     {
       "title": "Connect",
-      "text": "Connect to the nearby device using Wi-Fi or Wi-Fi Direct."
+      "text": "Connect the devices over local Wi-Fi or Wi-Fi Direct."
     },
     {
-      "title": "Select files",
-      "text": "Choose the photos, videos, documents or APKs you want to send."
+      "title": "Choose files",
+      "text": "Select one or more photos, videos, documents, APKs, or other supported files."
     },
     {
-      "title": "Transfer",
-      "text": "Send. Received files appear in Downloads/VayuShare."
+      "title": "Send",
+      "text": "Start the transfer. Received files are saved in Downloads/VayuShare."
     }
   ]
 }

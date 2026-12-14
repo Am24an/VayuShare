@@ -1,15 +1,19 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import site from "../data/site.json";
 import PlayButton from "./PlayButton.jsx";
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const menuToggleRef = useRef(null);
 
   useEffect(() => {
     if (!menuOpen) return undefined;
 
     const closeOnEscape = (event) => {
-      if (event.key === "Escape") setMenuOpen(false);
+      if (event.key === "Escape") {
+        setMenuOpen(false);
+        menuToggleRef.current?.focus();
+      }
     };
 
     window.addEventListener("keydown", closeOnEscape);
@@ -23,6 +27,7 @@ export default function Navbar() {
           <img src={site.logo} alt="" /> {site.name}
         </a>
         <button
+          ref={menuToggleRef}
           className="menu-toggle"
           type="button"
           aria-label={menuOpen ? "Close navigation" : "Open navigation"}

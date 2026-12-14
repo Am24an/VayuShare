@@ -10,7 +10,13 @@ export default function Videos() {
       <div className="videos">
         {data.items.filter((video) => video.youtubeId).map((v) => (
           <article className="video-card" key={v.youtubeId}>
-            <h3>{v.title}</h3>
+            <header className="video-card-header">
+              <div>
+                <span className="video-card-kicker">Video walkthrough</span>
+                <h3>{v.title}</h3>
+              </div>
+              <span className="video-card-hint">Click to play</span>
+            </header>
             <div className="frame">
               {activeVideo === v.youtubeId ? (
                 <iframe
@@ -27,7 +33,9 @@ export default function Videos() {
                   aria-label={`Play video: ${v.title}`}
                   onClick={() => setActiveVideo(v.youtubeId)}
                 >
-                  <img src={`https://img.youtube.com/vi/${v.youtubeId}/hqdefault.jpg`} alt="" loading="lazy" />
+                  <img src={`https://img.youtube.com/vi/${v.youtubeId}/maxresdefault.jpg`} alt="" loading="lazy" />
+                  <span className="video-poster-shade" aria-hidden="true" />
+                  <span className="video-poster-badge" aria-hidden="true">VayuShare demo</span>
                   <span className="video-play" aria-hidden="true">
                     <svg viewBox="0 0 24 24" fill="currentColor">
                       <path d="M8 5v14l11-7z" />

@@ -1,8 +1,11 @@
 node_modules/
 dist/
 dist-ssr/
+.venv/
 *.local
 .env
 .env.*
 !.env.example
 .DS_Store
+*.report.html
+*.report.json

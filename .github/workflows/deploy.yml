@@ -19,18 +19,46 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
-          node-version: 22
+          node-version: 24
           cache: npm
 
       - run: npm ci
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
       - run: npm run build
 
-      - uses: actions/upload-pages-artifact@v4
+      - name: Verify GitHub Pages asset paths
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from "node:fs";
+          import path from "node:path";
+
+          const html = fs.readFileSync("dist/index.html", "utf8");
+          const assets = [...html.matchAll(/(?:src|href)="([^"]+\.(?:js|css))"/g)]
+            .map(([, asset]) => asset);
+
+          if (assets.length === 0) {
+            throw new Error("No built JS or CSS assets found in dist/index.html.");
+          }
+
+          for (const asset of assets) {
+            if (!asset.startsWith("/VayuShare/assets/")) {
+              throw new Error(`Unexpected Pages asset path: ${asset}`);
+            }
+
+            const file = path.join("dist", asset.slice("/VayuShare/".length));
+            if (!fs.existsSync(file)) {
+              throw new Error(`Referenced asset does not exist: ${file}`);
+            }
+          }
+
+          console.log(`Verified ${assets.length} GitHub Pages assets.`);
+          NODE
+
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: ./dist
 
@@ -42,4 +70,4 @@ jobs:
       url: "${{ steps.deployment.outputs.page_url }}"
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
