@@ -1,0 +1,14 @@
+{
+  "name": "VayuShare",
+  "developer": "Bokacoders",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.bc.vayushare",
+  "logo": "https://play-lh.googleusercontent.com/ikAxE91lWOMHswW7ogE-7Q8Eu5b5sN5Ax76Ylojo-3n-Yp01wPB0cWPK-1xWjDn0MxWshnk-hI9myaFQ5nn1=s256",
+  "buttonText": "Get it on Google Play",
+  "nav": [
+    { "label": "Features", "href": "#features" },
+    { "label": "How to use", "href": "#how" },
+    { "label": "Videos", "href": "#videos" },
+    { "label": "Reviews", "href": "#reviews" },
+    { "label": "FAQ", "href": "#faq" }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Why VayuShare?",
+  "subtitle": "Simple, direct and private file transfers.",
+  "items": [
+    { "icon": "🚀", "title": "Fast local sharing", "text": "Transfer files between nearby devices using local Wi-Fi or Wi-Fi Direct." },
+    { "icon": "🔒", "title": "Privacy-focused", "text": "Files go device to device. They are not uploaded to cloud storage run by Bokacoders." },
+    { "icon": "🙋", "title": "No account needed", "text": "Core file sharing works without signing up or logging in." },
+    { "icon": "📂", "title": "All kinds of files", "text": "Photos, videos, audio, documents, PDFs, APKs, ZIP files and more." },
+    { "icon": "📥", "title": "Organised downloads", "text": "Received files are saved to Downloads/VayuShare so they are easy to find." },
+    { "icon": "✨", "title": "Easy to use", "text": "A clean interface to pick files, connect and send. Multiple files at once." }
+  ]
+}

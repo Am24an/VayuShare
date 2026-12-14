@@ -1,0 +1,10 @@
+{
+  "firstDelaySec": 10,
+  "repeatEverySec": 45,
+  "items": [
+    { "variant": "modal",  "title": "Get the VayuShare app", "text": "Fast, private file sharing. Free on Google Play.", "button": "Download now" },
+    { "variant": "bar",    "title": "Sharing files the easy way?", "text": "Take VayuShare with you.", "button": "Install" },
+    { "variant": "corner", "title": "No login. No cloud.", "text": "Send files straight to nearby devices.", "button": "Get the app" },
+    { "variant": "top",    "title": "📲 VayuShare is live on Google Play!", "text": "", "button": "Download →" }
+  ]
+}

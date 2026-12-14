@@ -1,0 +1,8 @@
+{
+  "title": "Watch & Learn",
+  "subtitle": "Short videos to get you going. Leave youtubeId empty to show a placeholder.",
+  "items": [
+    { "title": "▶ How to use VayuShare", "youtubeId": "" },
+    { "title": "⚙ How VayuShare works", "youtubeId": "cLXBWrYGsG4" }
+  ]
+}

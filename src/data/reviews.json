@@ -1,0 +1,21 @@
+{
+  "title": "Loved by Users",
+  "subtitle": "Real reviews from Google Play.",
+  "items": [
+    {
+      "name": "Navneet kumar Mishra",
+      "rating": 5,
+      "text": "This app makes sharing files super easy. I highly recommend it ❤️"
+    },
+    {
+      "name": "Laksh Tak",
+      "rating": 5,
+      "text": "I am using this app from a while, it's super easy to use and great for sharing files. This app is great, must try."
+    },
+    {
+      "name": "Rahul Kumar",
+      "rating": 5,
+      "text": "Very good UI, fast and easy to use."
+    }
+  ]
+}

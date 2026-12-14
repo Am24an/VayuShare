@@ -1,0 +1,12 @@
+{
+  "title": "FAQ",
+  "subtitle": "Quick answers.",
+  "items": [
+    { "q": "Is VayuShare free?", "a": "Yes, it is free to install. The app shows ads through Google AdMob." },
+    { "q": "Do I need an account?", "a": "No. No account is required for the core file-sharing functionality." },
+    { "q": "Are my files uploaded to the cloud?", "a": "No. Transfers go directly between nearby devices and are not routed through Bokacoders servers." },
+    { "q": "Where are received files saved?", "a": "In Downloads/VayuShare. They stay there even if you uninstall the app, so delete them manually if needed." },
+    { "q": "Which files can I share?", "a": "Photos, videos, audio, documents, PDFs, APKs, ZIP files and other supported files." },
+    { "q": "How do I get support?", "a": "Email bokacoders@gmail.com." }
+  ]
+}
