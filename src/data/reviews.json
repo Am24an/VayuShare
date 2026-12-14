@@ -16,6 +16,16 @@
       "name": "Rahul Kumar",
       "rating": 5,
       "text": "Very good UI, fast and easy to use."
+    },
+    {
+      "name": "Abhimanyu Kumar",
+      "rating": 5,
+      "text": "Nice app, amazing ui and good experience."
+    },
+    {
+      "name": "Amrit Raj",
+      "rating": 5,
+      "text": "Must use app for sharing purpose🥳🥳"
     }
   ]
 }

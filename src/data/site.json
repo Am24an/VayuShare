@@ -6,6 +6,7 @@
   "buttonText": "Get it on Google Play",
   "nav": [
     { "label": "Features", "href": "#features" },
+    { "label": "Screenshots", "href": "#screenshots" },
     { "label": "How to use", "href": "#how" },
     { "label": "Videos", "href": "#videos" },
     { "label": "Reviews", "href": "#reviews" },

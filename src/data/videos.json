@@ -1,8 +1,11 @@
 {
-  "title": "Watch & Learn",
-  "subtitle": "Short videos to get you going. Leave youtubeId empty to show a placeholder.",
+  "title": "See VayuShare in action",
+  "subtitle": "Watch how a nearby file transfer works.",
   "items": [
-    { "title": "▶ How to use VayuShare", "youtubeId": "" },
-    { "title": "⚙ How VayuShare works", "youtubeId": "cLXBWrYGsG4" }
-  ]
+    { "title": "How VayuShare works", "youtubeId": "cLXBWrYGsG4" }
+  ],
+  "comingSoon": {
+    "label": "Coming soon",
+    "message": "More VayuShare walkthroughs are on the way."
+  }
 }

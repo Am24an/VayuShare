@@ -1,9 +1,8 @@
 {
-  "bgImage": "/assets/hero-bg.jpg",
   "title": "VayuShare",
   "tagline": "Fast & private file sharing. Send photos, videos, documents, APKs and more directly to nearby devices.",
   "stats": [
-    { "value": "4.6★", "label": "Play Store rating" },
+    { "value": "4.7★", "label": "Play Store rating" },
     { "value": "50+", "label": "Downloads" },
     { "value": "No login", "label": "Account not required" }
   ]

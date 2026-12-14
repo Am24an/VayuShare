@@ -14,8 +14,9 @@ import PopupManager from "./components/PopupManager.jsx";
 export default function App() {
   return (
     <>
+      <a className="skip-link" href="#main-content">Skip to content</a>
       <Navbar />
-      <main>
+      <main id="main-content" tabIndex="-1">
         <Hero />
         <Features />
         <Screenshots />
