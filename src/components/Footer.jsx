@@ -35,18 +35,11 @@ function FooterIcon({ name }) {
     );
   }
   return (
-    <svg className="footer-icon play-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-      <defs>
-        <linearGradient id="play-gradient" x1="4" y1="3" x2="20" y2="21" gradientUnits="userSpaceOnUse">
-          <stop stopColor="#34A853" />
-          <stop offset=".5" stopColor="#4285F4" />
-          <stop offset="1" stopColor="#EA4335" />
-        </linearGradient>
-      </defs>
-      <path d="M5 3.5c-.6.3-1 1-1 1.8v13.4c0 .8.4 1.5 1 1.8L18.8 12 5 3.5Z" fill="url(#play-gradient)" />
-      <path d="m5 3.5 9.2 9.2 4.6-2.8L5 3.5Z" fill="#34A853" />
-      <path d="m14.2 12.7-9.2 7.8 13.8-8.5-4.6-2.8-1.6 3.5Z" fill="#4285F4" />
-      <path d="m14.2 12.7 4.6 2.8 1.1-.7a3.1 3.1 0 0 0 0-5.6l-1.1-.7-4.6 2.8Z" fill="#FBBC04" />
+    <svg className="footer-icon play-icon" viewBox="0 0 28.99 31.99" aria-hidden="true" focusable="false">
+      <path d="M13.54 15.28.12 29.34a3.66 3.66 0 0 0 5.33 2.16l15.1-8.6Z" fill="#ea4335" />
+      <path d="m27.11 12.89-6.53-3.74-7.35 6.45 7.38 7.28 6.48-3.7a3.54 3.54 0 0 0 1.5-4.79 3.62 3.62 0 0 0-1.5-1.5z" fill="#fbbc04" />
+      <path d="M.12 2.66a3.57 3.57 0 0 0-.12.92v24.84a3.57 3.57 0 0 0 .12.92L14 15.64Z" fill="#4285f4" />
+      <path d="m13.64 16 6.94-6.85L5.5.51A3.73 3.73 0 0 0 3.63 0 3.64 3.64 0 0 0 .12 2.65Z" fill="#34a853" />
     </svg>
   );
 }
