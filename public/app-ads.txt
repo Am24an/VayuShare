@@ -1,0 +1,2 @@
+# app-ads.txt file for VayuShare:
+google.com, pub-3725714538504989, DIRECT, f08c47fec0942fa0
