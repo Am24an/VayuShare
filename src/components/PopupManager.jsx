@@ -35,7 +35,11 @@ export default function PopupManager() {
     <>
       {p.variant === "modal" && <div className="ov" onClick={close} />}
       <div className={`pop p-${p.variant}`} role="dialog" aria-label={p.title}>
-        <button className="x" aria-label="Close" onClick={close}>×</button>
+        <button className="x" type="button" aria-label="Close" onClick={close}>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="m6 6 12 12M18 6 6 18" />
+          </svg>
+        </button>
         {p.variant !== "top" && <img src={site.logo} alt="" />}
         <div className="pop-body">
           <h4>{p.title}</h4>

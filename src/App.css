@@ -114,6 +114,7 @@
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-4); }
 .hero-qr {
   display: none;
+  font: inherit;
   justify-items: center;
   gap: 0.3rem;
   padding: 0.65rem;
@@ -122,7 +123,7 @@
   background: rgb(255 255 255 / 8%);
   color: #fff;
   text-align: center;
-  text-decoration: none;
+  cursor: pointer;
   transition: border-color var(--motion-fast), background var(--motion-fast), box-shadow var(--motion-fast);
 }
 .hero-qr:hover {
@@ -133,6 +134,43 @@
 .hero-qr svg { display: block; width: 7.5rem; height: 7.5rem; border-radius: 0.2rem; }
 .hero-qr-title { font-size: 0.78rem; font-weight: 750; line-height: 1.2; }
 .hero-qr-hint { color: rgb(255 255 255 / 72%); font-size: 0.68rem; line-height: 1.2; }
+.qr-dialog {
+  position: fixed;
+  inset: 0;
+  width: min(28rem, calc(100% - 2rem));
+  max-height: calc(100% - 2rem);
+  margin: auto;
+  padding: clamp(1.5rem, 5vw, 2.5rem);
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: 1.5rem;
+  background: var(--card);
+  color: var(--text);
+  text-align: center;
+  box-shadow: 0 24px 80px rgb(0 0 0 / 42%);
+}
+.qr-dialog::backdrop { background: rgb(3 10 18 / 76%); backdrop-filter: blur(5px); }
+.qr-dialog h2 { margin: 0 2rem 0.5rem; font-size: clamp(1.35rem, 4vw, 1.8rem); line-height: 1.2; }
+.qr-dialog > p { max-width: 24rem; margin: 0 auto 1.5rem; color: var(--muted); }
+.qr-dialog-code { width: fit-content; max-width: 100%; margin-inline: auto; padding: 0.75rem; border-radius: 1rem; background: #fff; }
+.qr-dialog-code svg { display: block; width: min(70vw, 17.5rem); height: auto; }
+.qr-dialog-close, .pop .x {
+  width: 2.75rem;
+  height: 2.75rem;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--soft);
+  color: var(--muted);
+  cursor: pointer;
+  transition: border-color var(--motion-fast), background var(--motion-fast), color var(--motion-fast), transform var(--motion-fast);
+}
+.qr-dialog-close { position: absolute; top: 0.65rem; right: 0.65rem; color: var(--text); }
+.qr-dialog-close:hover, .pop .x:hover { border-color: var(--brand-border); background: var(--brand-tint); color: var(--brand-on-surface); }
+.qr-dialog-close:active, .pop .x:active { transform: scale(0.94); }
+.qr-dialog-close svg, .pop .x svg { width: 1.15rem; height: 1.15rem; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
 @media (min-width: 840px) {
   .hero-qr { display: grid; }
 }
@@ -207,9 +245,10 @@
   background: var(--card);
   color: var(--text);
   cursor: pointer;
-  transition: border-color var(--motion-fast), color var(--motion-fast), background var(--motion-fast);
+  transition: border-color var(--motion-fast), color var(--motion-fast), background var(--motion-fast), transform var(--motion-fast);
 }
-.gallery-control:hover { border-color: var(--brand-on-surface); color: var(--brand-on-surface); }
+.gallery-control:hover { border-color: var(--brand-on-surface); background: var(--brand-tint); color: var(--brand-on-surface); }
+.gallery-control:active { transform: scale(0.96); }
 .gallery-control svg { width: 1.2rem; height: 1.2rem; }
 .shots {
   display: flex;
@@ -437,7 +476,10 @@
   cursor: pointer;
   font-weight: 650;
   list-style: none;
+  transition: background var(--motion-fast), color var(--motion-fast);
 }
+.faq summary:hover { background: var(--brand-tint); color: var(--brand-on-surface); }
+.faq summary:active { background: rgb(92 168 255 / 16%); }
 .faq summary::-webkit-details-marker { display: none; }
 .faq summary::after { content: "+"; color: var(--brand-on-surface); font-size: 1.35rem; line-height: 1; }
 .faq details[open] summary::after { content: "−"; }
@@ -463,7 +505,7 @@
   position: fixed; z-index: 100; background: var(--card); color: var(--text); border: 1px solid var(--line);
   box-shadow: 0 20px 60px rgba(0, 0, 0, .35); animation: fade .4s ease both;
 }
-.pop .x { position: absolute; top: 6px; right: 12px; min-width: 44px; min-height: 44px; display: grid; place-items: center; background: none; border: 0; font-size: 1.6rem; line-height: 1; cursor: pointer; color: var(--muted); }
+.pop .x { position: absolute; top: 6px; right: 12px; }
 .pop img { width: 56px; height: 56px; border-radius: 14px; }
 .pop h4 { font-size: 1.05rem; }
 .pop p { color: var(--muted); font-size: .9rem; margin: 4px 0 12px; }
@@ -519,7 +561,8 @@
 }
 .p-top .pop-body { min-width: 0; }
 .p-top .btn { white-space: nowrap; }
-.p-top .x { color: #fff; }
+.p-top .x { border-color: rgb(255 255 255 / 28%); background: rgb(255 255 255 / 8%); color: #fff; }
+.p-top .x:hover { border-color: rgb(255 255 255 / 60%); background: rgb(255 255 255 / 18%); color: #fff; }
 
 @media (max-width: 600px) {
   .p-bar {
@@ -609,7 +652,10 @@
     background: transparent;
     color: #fff;
     cursor: pointer;
+    transition: border-color var(--motion-fast), background var(--motion-fast), transform var(--motion-fast);
   }
+  .menu-toggle:hover { border-color: rgb(255 255 255 / 52%); background: rgb(255 255 255 / 8%); }
+  .menu-toggle:active { transform: scale(0.96); }
   .menu-toggle svg { width: 1.35rem; height: 1.35rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
   .links {
     position: absolute;
