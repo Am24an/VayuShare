@@ -1,6 +1,7 @@
 import hero from "../data/hero.json";
 import site from "../data/site.json";
 import screenshots from "../data/screenshots.json";
+import { QRCodeSVG } from "qrcode.react";
 import PlayButton from "./PlayButton.jsx";
 
 export default function Hero() {
@@ -14,7 +15,26 @@ export default function Hero() {
           <p className="hero-eyebrow">File sharing for Android</p>
           <h1>{hero.title}</h1>
           <p>{hero.tagline}</p>
-          <PlayButton />
+          <div className="hero-actions">
+            <PlayButton />
+            <a
+              className="hero-qr"
+              href={site.playUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open VayuShare on Google Play or scan the QR code"
+            >
+              <QRCodeSVG
+                value={site.playUrl}
+                size={120}
+                level="M"
+                marginSize={4}
+                aria-hidden="true"
+              />
+              <span className="hero-qr-title">Scan to install</span>
+              <span className="hero-qr-hint">Use your phone camera</span>
+            </a>
+          </div>
           <dl className="stats" aria-label="VayuShare highlights">
             {hero.stats.map((stat) => (
               <div className="stat" key={stat.label}>
